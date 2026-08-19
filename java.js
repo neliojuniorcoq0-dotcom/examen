@@ -67,19 +67,20 @@ for (i = 1 ; i <= 10 ; i++){
 */
 
 /*foctions 
+function estpair(nombre){
+    
+    if (nombre % 2 === 0){
+        console.log(`il est paire `)
+    }
+    else {
+        console.log(`non `)
+    }
+    return "nombre"
+    console.log(nombre)
+}
+let nombre = Number(prompt(`un nombre svp`))
+estpair(nombre);
 
-function estpaire(nombre){
-    let nombre = Number(prompt(`Entrez un nombre  svp :`))
-    if (nombre % 2 === 0 ){
-    console.log(`true`)
-}
-else {
-    console.log(`false`)
-}
-return "nombre"
-}
-
-console.log(nombre)
 
 
 function moyenne(note1,note2,not3){
